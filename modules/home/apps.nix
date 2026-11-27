@@ -86,7 +86,7 @@
 
 	programs.firefox = {
 		enable = true;
-		nativeMessagingHosts.packages = [ ];
+		#nativeMessagingHosts.packages = [ ];
 	};
 
 }
