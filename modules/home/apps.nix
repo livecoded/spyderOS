@@ -83,4 +83,10 @@
 			"--enable-features=AcceleratedVideoDecodeLinuxGL,AcceleratedVideoDecodeLinuxZeroCopyGL,VaapiVideoDecoder,VaapiIgnoreDriverChecks,QuickIntensiveWakeUpThrottlingAfterLoading"
 		];
 	};
+
+	programs.firefox = {
+		enable = true;
+		nativeMessaginHosts.packages = [ ];
+	};
+
 }
