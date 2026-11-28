@@ -48,7 +48,7 @@ let
 		"image/jxl"
   ];
 	
-	firefox = "org.mozilla.firefox.desktop";
+	firefox = "firefox.desktop";
 	webBrowser = [
 	"x-scheme-handler/http"
 	"x-scheme-handler/https"
@@ -156,6 +156,6 @@ let
 			PAGER = "moor";
 		};
 
-  	home.username = "spyx";
-  	home.homeDirectory = "/home/spyx";
+  	#home.username = "${osConfig.spyderos.user.name}";
+  	#home.homeDirectory = "/home/spyx";
 }
