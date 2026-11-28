@@ -11,6 +11,12 @@
 	services.throttled = {
 		enable = true;
 		extraConfig = ''
+			
+			[GENERAL]
+			Enabled: True
+			Sysfs_Power_Path: /sys/class/power_supply/AC*/online
+			Autoreload: True
+
 			[AC]
 			Update_Rate_s: 5
 			PL1_Tdp_W: 25
