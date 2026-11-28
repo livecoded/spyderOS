@@ -49,7 +49,7 @@
      CACHE: -50
      UNCORE: -30
      ANALOGIO: 0
-		'';
+    '';
 	};
 	
 	services.flatpak.enable = true;
