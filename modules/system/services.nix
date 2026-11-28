@@ -10,9 +10,41 @@
 
 	services.throttled = {
 		enable = true;
-		#extraConfig = ''
-		#
-		#'';
+		extraConfig = ''
+			[AC]
+			Update_Rate_s: 5
+			PL1_Tdp_W: 25
+			PL1_Duration_s: 28
+			PL2_Tdp_W: 30
+			PL2_Duration_S: 0.002
+			Trip_Temp_C: 90
+			cTDP: 0
+			Disable_BDPROCHOT: False
+
+			[BATTERY]
+			Update_Rate_s: 30
+			PL1_Tdp_W: 15
+			PL1_Duration_s: 28
+			PL2_Tdp_W: 20
+			PL2_Duration_S: 0.002
+			Trip_Temp_C: 80
+			cTDP: 0
+			Disable_BDPROCHOT: False
+
+			[UNDERVOLT.AC]
+			CORE: -75
+			GPU: -50
+			CACHE: -75
+			UNCORE: -50
+			ANALOGIO: 0
+
+			[UNDERVOLT.BATTERY]
+			CORE: -50
+			GPU: -30
+			CACHE: -50
+			UNCORE: -30
+			ANALOGIO: 0
+		'';
 	};
 	
 	services.flatpak.enable = true;
