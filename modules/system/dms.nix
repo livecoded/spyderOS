@@ -20,7 +20,7 @@
 	programs.dms-greeter = {
 		enable = true;
 		compositor.name = "niri";
-		configHome = "/home/spyx";
+		configHome = "/home/${config.spyderos.user.name}";
 		compositor.customConfig = ''
 			hotkey-overlay {
 				skip-at-startup

@@ -7,6 +7,13 @@
 	};
 
 	services.upower.enable = true;
+
+	services.throttled = {
+		enable = true;
+		#extraConfig = ''
+		#
+		#'';
+	};
 	
 	services.flatpak.enable = true;
 
