@@ -29,7 +29,9 @@
 		cliphist
 		dconf
     foot
-		haruna
+		(haruna.override {
+			yt-dlp = null;
+		})
 		glib
 		inkscape
 		kdePackages.breeze
