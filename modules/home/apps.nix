@@ -42,7 +42,6 @@
 		libsForQt5.qt5ct
 		loupe
 		moor
-		mpv
    	nautilus
 		playerctl
 		qalculate-qt
@@ -57,30 +56,4 @@
 		yazi
   ];
 
-	services.easyeffects = { 
-		enable = true;
-	};
-
-	programs.obs-studio = {
-		enable = true;
-		plugins = with pkgs.obs-studio-plugins; [
-			obs-pipewire-audio-capture
-			wlrobs
-			obs-backgroundremoval
-		];
-	};
-	
-	programs.chromium = {
-		enable = true;
-		commandLineArgs = [
-			"--disable-features=AudioFocusEnhancement,AudioFocusDuckFlash"
-			"--ozone-platform-hint=auto"
-		
-			"--ignore-gpu-blocklist" 
-			"--enable-gpu-rasterization" 
-			"--enable-zero-copy"
-
-			"--enable-features=AcceleratedVideoDecodeLinuxGL,AcceleratedVideoDecodeLinuxZeroCopyGL,VaapiVideoDecoder,VaapiIgnoreDriverChecks,QuickIntensiveWakeUpThrottlingAfterLoading"
-		];
-	};
 }
