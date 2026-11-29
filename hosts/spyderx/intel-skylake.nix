@@ -14,7 +14,7 @@
 		options snd_hda_intel power_save=0
 	'';
 
-	nix = { 
+	nix = {
 		settings = {
 			# Build 1 derivation at a time.
 			max-jobs = 1;
@@ -34,7 +34,7 @@
 
 		# Keep desktop responsive when a local build happens
 		daemonCPUSchedPolicy = "idle";
-		daemonIOShedClass = "idle";
+		daemonIOSchedClass = "idle";
 	};
 
 	#services.tlp = {
