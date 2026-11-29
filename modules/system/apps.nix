@@ -58,7 +58,6 @@
 	whois
 	wl-clipboard
 	wlr-randr
-	#yt-dlp
 	zoxide 
   zip
   ];

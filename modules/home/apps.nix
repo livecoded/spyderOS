@@ -29,6 +29,7 @@
 		cliphist
 		dconf
     foot
+		haruna
 		glib
 		inkscape
 		kdePackages.breeze
@@ -42,7 +43,6 @@
 		libsForQt5.qt5ct
 		loupe
 		moor
-		mpv
    	nautilus
 		playerctl
 		qalculate-qt
