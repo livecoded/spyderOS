@@ -29,7 +29,7 @@
 		cliphist
 		dconf
     foot
-		(haruna.override = {
+		(pkgs.haruna.override {
 			yt-dlp = null;
 		})
 		glib
