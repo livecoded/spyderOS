@@ -128,7 +128,7 @@
 		auto-optimise-store = true;
 
   # Bypasses sudo requirement for builds
-		trusted-users = [ "root" "spyx" ];
+		trusted-users = [ "root" "${config.spyderos.user.name}" ];
 	};
 
 }
