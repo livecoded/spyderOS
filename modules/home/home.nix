@@ -58,6 +58,7 @@ let
 	mpv = "mpv.desktop";
 	videoPlayer = [
 		"video/mp4"
+		"video/mkv"
 	];
 
  in
