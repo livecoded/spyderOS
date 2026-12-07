@@ -107,7 +107,7 @@
     flags = [ "-L" ];
 
     # Update exactly on Mon at 07:00:00 local time
-    dates = "Mon *-*-* 07:00:00"; 
+    dates = "Sun *-*-* 07:00:00"; 
 
     # Spread the download load across a 15-minute window
     randomizedDelaySec = "15min"; 
