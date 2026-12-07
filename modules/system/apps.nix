@@ -7,6 +7,7 @@
 	in
 {
 	environment.systemPackages = with pkgs; [
+	android-tools
 	bibata-cursors
 	brightnessctl
 	cmake 
