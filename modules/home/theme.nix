@@ -37,6 +37,7 @@
 
   # Set cursor pointer globally for X11/Wayland fallbacks
   home.pointerCursor = {
+		enable = true;
     gtk.enable = true;
     x11.enable = true;
     name = "Bibata-Modern-Ice";
