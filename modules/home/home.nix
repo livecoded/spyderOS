@@ -60,6 +60,9 @@ let
 		"video/mp4"
 		"video/matroska"
 	];
+	
+	yazi = "yazi.desktop";
+	fileManager = "inode/directory";
 
  in
   {
@@ -95,7 +98,8 @@ let
 			defaultApplications = 
 				(lib.genAttrs imageTypes (_: loupe)) //
 				(lib.genAttrs webBrowser (_: firefox)) //
-				(lib.genAttrs videoPlayer (_:mpv));
+				(lib.genAttrs videoPlayer (_:mpv)) //
+				(lib.genAttrs fileManager (_:yazi));
 		}; 
 
 		home.sessionVariables = {
