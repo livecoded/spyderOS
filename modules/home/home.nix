@@ -98,7 +98,7 @@ let
 			defaultApplications = 
 				(lib.genAttrs imageTypes (_: loupe)) //
 				(lib.genAttrs webBrowser (_: firefox)) //
-				(lib.genAttrs videoPlayer (_:mpv));
+				(lib.genAttrs videoPlayer (_:mpv)) // 
 				"${fileManager}" = yazi;
 		}; 
 
