@@ -64,6 +64,13 @@ let
 	yazi = "yazi.desktop";
 	fileManager = "inode/directory";
 
+	apps = {
+		"${yazi}" = fileManager;
+		"${mpv}" = videoPlayer;
+		"${loupe}" = imageTypes;
+		"${firefox}" = webBrowser;
+	}
+
  in
   {
 		imports = [ 
@@ -95,11 +102,10 @@ let
 	
 		xdg.mimeApps = {
 			enable = true;
-			defaultApplications = 
-				(lib.genAttrs imageTypes (_: loupe)) //
-				(lib.genAttrs webBrowser (_: firefox)) //
-				(lib.genAttrs videoPlayer (_:mpv)) // 
-				"${fileManager}" = yazi;
+			defaultApplications = lib.concatMapAttrs (
+				desktop: mimes: lib.genAttrs mimes (_: desktop)
+			) apps;
+				
 		}; 
 
 		home.sessionVariables = {
