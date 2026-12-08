@@ -62,7 +62,7 @@ let
 	];
 	
 	yazi = "yazi.desktop";
-	fileManager = "inode/directory";
+	fileManager = ["inode/directory"];
 
 	apps = {
 		"${yazi}" = fileManager;
