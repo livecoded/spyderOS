@@ -69,7 +69,7 @@ let
 		"${mpv}" = videoPlayer;
 		"${loupe}" = imageTypes;
 		"${firefox}" = webBrowser;
-	}
+	};
 
  in
   {
