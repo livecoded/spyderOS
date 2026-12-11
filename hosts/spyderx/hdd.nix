@@ -39,7 +39,7 @@
 					echo "Disk found! Restting and restarting mnt-hdd automount."
 					${pkgs.systemd}/bin/systemctl reset-failed mnt-hdd.automount mnt-hdd.mount || true
 					${pkgs.systemd}/bin/systemctl restart mnt-hdd.automount || true
-					${pkgs.systemd}/bin/systemctl --machine=${config.spyderos.user.name}@.host --user restart jellyfin-container.service || true
+					${pkgs.systemd}/bin/systemctl --machine=spyx@.host --user restart jellyfin-container.service || true
 					echo "Successfully reinitialized mnt-hdd automount unit."
 
 					if [ -S /run/user/1000/bus ]; then
