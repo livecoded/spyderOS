@@ -30,7 +30,7 @@
 			RestartSec = "5s";
     };
   };
-	users.user.${config.spyderos.user.name}.linger = true;
+	users.users.${config.spyderos.user.name}.linger = true;
   # Open the host firewall port
   networking.firewall.allowedTCPPorts = [ 8096 ];
 }
