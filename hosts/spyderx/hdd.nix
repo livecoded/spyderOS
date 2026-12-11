@@ -33,12 +33,19 @@
 		wantedBy = [ "systemd-suspend.service" "systemd-hibernate.service" ];
 		script = ''
 			echo "System resumed: checking for /mnt/hdd disk (UUID: EFFF-F48F)."
-			echo "Restarting jellyfin-container.service!"
+			echo "System resumed: checking for jellyfin-container.service."
+
+			waited=0
+			while [ ! -e /dev/disk/by-uuid/EFFF-F48F ] && [ "$waited" -lt 15 ]; do
+				sleep 1
+				waited=$((waited + 1))
+			done
 
 			if [ -e /dev/disk/by-uuid/EFFF-F48F ]; then
-					echo "Disk found! Restting and restarting mnt-hdd automount."
+					echo "Disk found! Restting and restarting mnt-hdd automount and jellyfin-container."
 					${pkgs.systemd}/bin/systemctl reset-failed mnt-hdd.automount mnt-hdd.mount || true
 					${pkgs.systemd}/bin/systemctl restart mnt-hdd.automount || true
+					${pkgs.systemd}/bin/systemctl start mnt-hdd.mount || true
 					${pkgs.systemd}/bin/systemctl --machine=spyx@.host --user restart jellyfin-container.service || true
 					echo "Successfully reinitialized mnt-hdd automount unit."
 
@@ -46,9 +53,10 @@
 						export XDG_RUNTIME_DIR=/run/user/1000
 						export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
 						${pkgs.libnotify}/bin/notify-send "Storage Ready" "External drive /mnt/hdd has successfully reinitialized." || true
+						${pkgs.libnotify}/bin/notify-send "Jellyfin reintialized!"
 					fi
 			else
-					echo "Disk /dev/disk/by-uuid/EFFF-F48F not detected. Skipping automount reset."
+					echo "Disk /dev/disk/by-uuid/EFFF-F48F not detected. Skipping automount and jellyfin-container reset."
 			fi
 		'';
 		serviceConfig.Type = "oneshot";
