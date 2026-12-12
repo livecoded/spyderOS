@@ -58,8 +58,18 @@ let
 	mpv = "mpv.desktop";
 	videoPlayer = [
 		"video/mp4"
-		"video/mkv"
+		"video/matroska"
 	];
+	
+	yazi = "yazi.desktop";
+	fileManager = ["inode/directory"];
+
+	apps = {
+		"${yazi}" = fileManager;
+		"${mpv}" = videoPlayer;
+		"${loupe}" = imageTypes;
+		"${firefox}" = webBrowser;
+	};
 
  in
   {
@@ -92,10 +102,10 @@ let
 	
 		xdg.mimeApps = {
 			enable = true;
-			defaultApplications = 
-				(lib.genAttrs imageTypes (_: loupe)) //
-				(lib.genAttrs webBrowser (_: firefox)) //
-				(lib.genAttrs videoPlayer (_:mpv));
+			defaultApplications = lib.concatMapAttrs (
+				desktop: mimes: lib.genAttrs mimes (_: desktop)
+			) apps;
+				
 		}; 
 
 		home.sessionVariables = {

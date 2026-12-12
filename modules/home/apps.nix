@@ -38,7 +38,7 @@
 		kdePackages.qqc2-desktop-style
 		keepassxc
 		kitty 
-    libreoffice-fresh
+    libreoffice
 		libsForQt5.qt5ct
 		loupe
 		moor
