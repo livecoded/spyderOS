@@ -50,10 +50,18 @@
 					echo "Successfully reinitialized mnt-hdd automount unit."
 
 					if [ -S /run/user/1000/bus ]; then
-						export XDG_RUNTIME_DIR=/run/user/1000
-						export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+						${pkgs.systemd}/bin/systemd-run \
+							--machine=spyx@.host \
+							--user \
+							--quiet \
+							--collect \
 						${pkgs.libnotify}/bin/notify-send "Storage Ready" "External drive /mnt/hdd has successfully reinitialized." || true
-						${pkgs.libnotify}/bin/notify-send "Jellyfin reintialized!"
+						@{pkgs.systemd}/bin/systemd-run \
+							--machine=spyx@.host \
+							--user \
+							--quiet \
+							--collect \
+						${pkgs.libnotify}/bin/notify-send "Jellyfin reintialized!" || true
 					fi
 			else
 					echo "Disk /dev/disk/by-uuid/EFFF-F48F not detected. Skipping automount and jellyfin-container reset."
