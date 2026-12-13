@@ -2,5 +2,6 @@
 let spyderos = config.spyderos
 in
 {
-  spyderos.enable = true
+  spyderos.user.name = "spyder";
+
 }
