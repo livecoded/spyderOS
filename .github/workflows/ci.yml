@@ -8,10 +8,6 @@ on:
   push:
     branches:
      - testing
-  pull_request:
-    branches:
-    - main
-    - rework
 
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
