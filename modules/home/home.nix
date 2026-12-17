@@ -110,7 +110,8 @@ let
 
 		home.sessionVariables = {
 			PAGER = "moor";
-			MANPAGER = "moor";
+			MANPAGER = "bat -p -lman";
+			BAT_PAGER = "moor";
 			MOOR = "--style=catppuccin-mocha --statusbar=bold";
 		};
 }
