@@ -25,8 +25,8 @@
 	go 
 	hdparm
 	intel-gpu-tools
-	iw
 	iotop-c
+	iw
 	jq
 	lm_sensors
 	lshw
@@ -68,7 +68,6 @@
 		XCURSOR_SIZE = "14";
 	};
 
-
   fonts = { 
 		packages = with pkgs; [
   		comfortaa
@@ -80,6 +79,7 @@
   		source-code-pro
 			vista-fonts
 		];
+		
 		fontconfig = {
 			enable = true;
 			defaultFonts = {

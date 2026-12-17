@@ -28,33 +28,33 @@
 		cava 
 		cliphist
 		dconf
-    foot
 		glib
 		inkscape
 		kdePackages.breeze
 		kdePackages.breeze-gtk
 		kdePackages.dolphin
-		kdePackages.qt6ct
 		kdePackages.qqc2-desktop-style
+		kdePackages.qt6ct
 		keepassxc
 		kitty 
-    libreoffice
 		libsForQt5.qt5ct
 		loupe
 		moor
 		mpv
-   	nautilus
 		playerctl
 		qalculate-qt
 		remmina
 		scrcpy
 		shotcut
 		transmission_4-gtk
-		vlc
 		unstable.vscode
+		vlc
 		wineWow64Packages.stable
 		winetricks
 		yazi
+   	nautilus
+    foot
+    libreoffice
   ];
 
 }

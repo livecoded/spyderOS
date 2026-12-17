@@ -8,14 +8,18 @@
 		vimAlias = true;
 
 		extraPackages = with pkgs; [
+			ansible-language-server
+			ansible-lint
+			clang-tools
+			cmake-language-server
 			fd
-			stylua
 			lua-language-server
 			pyright
-			clang-tools
-			vscode-langservers-extracted
-			cmake-language-server
 			rust-analyzer
+			stylua
+			vscode-langservers-extracted
+			yaml-language-server
+			yamllint
 		];
 		sideloadInitLua = true;
 	};
