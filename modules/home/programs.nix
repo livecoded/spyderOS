@@ -87,6 +87,7 @@
 		config = {
 			style = "plain";
 			theme = "Catppuccin Mocha";
+			color = "always";
 		};
 	};
 
