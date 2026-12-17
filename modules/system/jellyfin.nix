@@ -6,7 +6,7 @@
     wantedBy = [ "default.target" ];
     after = [ "network-online.target" ];
 		wants = [ "network-online.target" ];
-		path = [ "/run/wrappers/bin" ];
+		path = [ "/run/wrappers" ];
 
     serviceConfig = {
       ExecStartPre = [ 

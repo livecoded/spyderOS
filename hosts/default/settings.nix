@@ -1,5 +1,5 @@
 { config, pkgs, ... }:
-let spyderos = config.spyderos
+let spyderos = config.spyderos;
 in
 {
   spyderos.user.name = "spyder";
