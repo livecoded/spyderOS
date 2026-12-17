@@ -110,7 +110,7 @@ let
 
 		home.sessionVariables = {
 			PAGER = "moor";
-			MANPAGER = "batman";
-			MOOR = "--style=dracula --statusbar=bold --terminal-fg";
+			MANPAGER = "moor";
+			MOOR = "--style=catppuccin-mocha --statusbar=bold";
 		};
 }
