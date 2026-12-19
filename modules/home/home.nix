@@ -15,7 +15,6 @@ let
 		"fastfetch"
 		"fish"
 		"foot"
-		"gammastep"
 		"joplin-desktop"
 		"kitty"
 		"libreoffice"
