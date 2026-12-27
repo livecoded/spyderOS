@@ -82,4 +82,13 @@
 		#nativeMessagingHosts.packages = [ ];
 	};
 
+	programs.bat = {
+		enable = true;
+		config = {
+			style = "plain";
+			theme = "Catppuccin Mocha";
+			color = "always";
+		};
+	};
+
 }

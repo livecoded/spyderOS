@@ -3,35 +3,34 @@
 let
   dotfilesPath = "${config.home.homeDirectory}/dotfile/.config";  
   configDirs = [
-		#"niri"
-		"mango"
-		"kitty"
-		"nvim"
-		"alacritty"
-		"quickshell"
 		"DankMaterialShell"
-		"dms"
-		"danksearch"
-		"dgop"
+		"GIMP"
+		"alacritty"
 		"btop"
 		"cava"
+		"danksearch"
+		"dgop"
+		"dms"
 		"easyeffects"
 		"fastfetch"
 		"fish"
 		"foot"
-		"gammastep"
-		"GIMP"
 		"joplin-desktop"
+		"kitty"
 		"libreoffice"
+		"mango"
 		"mpv"
+		"nvim"
 		"obs-studio"
-		"qt6ct"
 		"qt5ct"
+		"qt6ct"
+		"quickshell"
 		"sunshine"
 		"xdg-desktop-portal"
 		"xdg-desktop-portal-wlr"
 		"yazi"
 		"ytdlp-gui"
+		#"niri"
     ];
 
 	loupe = "org.gnome.Loupe.desktop";
@@ -110,5 +109,8 @@ let
 
 		home.sessionVariables = {
 			PAGER = "moor";
+			MANPAGER = "bat -p -lman";
+			BAT_PAGER = "moor";
+			MOOR = "--style=catppuccin-mocha --statusbar=bold";
 		};
 }

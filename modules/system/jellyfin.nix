@@ -6,7 +6,7 @@
     wantedBy = [ "default.target" ];
     after = [ "network-online.target" ];
 		wants = [ "network-online.target" ];
-		path = [ "/run/wrappers/bin" ];
+		path = [ "/run/wrappers" ];
 
     serviceConfig = {
       ExecStartPre = [ 
@@ -24,7 +24,6 @@
 					-v /mnt/hdd/Pictures:/pictures:ro \
           docker.io/jellyfin/jellyfin:latest
       '';
-			ExecStartPost = "-${pkgs.libnotify}/bin/notify-send -a \"Jelyfin\" \"Media server is running on port 8096.\"";
       ExecStop = "${pkgs.podman}/bin/podman stop -t 10 jellyfin";
       Restart = "always";
 			RestartSec = "5s";
