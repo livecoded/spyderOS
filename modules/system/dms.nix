@@ -12,7 +12,7 @@
 	
 	services.displayManager.dux-greeter = {
 		enable = true;
-		compositor.name = "mangowc";
+		compositor.name = "niri";
 		configHome = "/home/${config.spyderos.user.name}";
 		compositor.customConfig = ''
 			hotkey-overlay {
