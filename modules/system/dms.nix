@@ -14,6 +14,20 @@
 		enable = true;
 		compositor.name = "mangowc";
 		configHome = "/home/${config.spyderos.user.name}";
+		compositor.customConfig = ''
+			hotkey-overlay {
+				skip-at-startup
+			}
+
+			cursor {
+	
+				xcursor-theme "Bibata-Modern-Ice"
+	
+				xcursor-size 16
+	
+				hide-after-inactive-ms 10000
+			}
+		'';
 	};
 	
 	users.users.greeter = {
