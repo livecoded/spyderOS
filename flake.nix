@@ -14,6 +14,7 @@
 			url = "github:mangowm/mango";
 			inputs.nixpkgs.follows = "nixpkgs-unstable";
 		};
+	};
 
 	outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, mango, ... }@inputs: {  
   	nixosConfigurations.spyxnix = nixpkgs.lib.nixosSystem {
