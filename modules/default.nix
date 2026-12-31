@@ -7,7 +7,7 @@
     ./system/bluetooth.nix
     ./system/boot.nix
     ./system/btrfs.nix
-		./system/dms.nix
+		./system/dux.nix
 		./system/jellyfin.nix
     ./system/mangowm.nix
     ./system/networking.nix

@@ -49,7 +49,7 @@
   qt = {
     enable = true;
     # Platform theme integration
-    platformTheme.name = "qtct"; # Integrates Qt apps with GTK theme settings
+    platformTheme.name = "qtengine"; # Integrates Qt apps with GTK theme settings
 	};
 
 }

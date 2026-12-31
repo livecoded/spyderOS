@@ -1,23 +1,16 @@
 { config, pkgs, inputs, ... }:
 
 {
-  programs.dank-material-shell = {
+  programs.dux-shell = {
     enable = true;
 
     systemd = {
       enable = true;
       restartIfChanged = true;
     };
-
-    # Core features
-    enableSystemMonitoring = true;
-    enableVPN = true;
-    enableDynamicTheming = true;
-    enableAudioWavelength = true;
-    enableCalendarEvents = true;	
   };
 	
-	programs.dms-greeter = {
+	services.displayManager.dux-greeter = {
 		enable = true;
 		compositor.name = "niri";
 		configHome = "/home/${config.spyderos.user.name}";
@@ -36,7 +29,9 @@
 			}
 		'';
 	};
-	
+
+	services.power-profiles-daemon.enable = true;
+
 	users.users.greeter = {
 			extraGroups = [ "video" ];
 	};
@@ -48,5 +43,4 @@
 	};
 	
 	programs.niri.enable = true;
-
 }

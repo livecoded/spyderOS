@@ -14,20 +14,9 @@
 			url = "github:mangowm/mango";
 			inputs.nixpkgs.follows = "nixpkgs-unstable";
 		};
-
-    dms = {
-      url = "github:duxlabs-dev/dux-shell/stable";
-			inputs.nixpkgs.follows = "nixpkgs";
-  	};
-
-		dux-greeter = {
-      url = "github:duxlabs-dev/dux-greeter";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
 	};
 
-	outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, mango, dms, ... }@inputs: {  
+	outputs = { self, nixpkgs, nixpkgs-unstable, home-manager, mango, ... }@inputs: {  
   	nixosConfigurations.spyxnix = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
     
@@ -35,10 +24,6 @@
         ./modules/default.nix
 
 				./hosts/spyderx/default.nix
-      
-				inputs.dux-greeter.nixosModules.default
-
-				inputs.dms.nixosModules.dank-material-shell 
 				
 				{ nixpkgs.hostPlatform = "x86_64-linux"; }
 
