@@ -40,4 +40,5 @@
 		XCURSOR_PATH = "/run/current-system/sw/share/icons";
 	};
 	
+	programs.niri.enable = true;
 }
