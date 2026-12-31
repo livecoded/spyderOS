@@ -29,7 +29,9 @@
 			}
 		'';
 	};
-	
+
+	services.power-profiles-daemon.enable = true;
+
 	users.users.greeter = {
 			extraGroups = [ "video" ];
 	};
