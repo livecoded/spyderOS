@@ -12,7 +12,7 @@
 	
 	services.displayManager.dux-greeter = {
 		enable = true;
-		compositor.name = "mango";
+		compositor.name = "mangowc";
 		configHome = "/home/${config.spyderos.user.name}";
 	};
 	
